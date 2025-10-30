@@ -1,0 +1,45 @@
+{
+  "name": "dating",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack -p 8033",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@next/third-parties": "^15.5.4",
+    "@paypal/react-paypal-js": "^8.8.2",
+    "@react-spring/web": "^9.7.5",
+    "@stripe/stripe-js": "^5.5.0",
+    "@vercel/analytics": "^1.4.1",
+    "audit": "^0.0.6",
+    "axios": "^1.8.2",
+    "dating": "file:",
+    "firebase": "^11.10.0",
+    "fix": "^0.0.3",
+    "form-data": "^4.0.4",
+    "framer-motion": "^11.18.1",
+    "i": "^0.3.7",
+    "moment": "^2.30.1",
+    "next": "^15.5.4",
+    "next-auth": "^4.24.11",
+    "openai": "^4.80.1",
+    "prop-types": "^15.8.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-gtm-module": "^2.0.11",
+    "react-tinder-card": "^1.6.4",
+    "react-toastify": "^11.0.5",
+    "stripe": "^17.5.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "eslint": "^9",
+    "eslint-config-next": "15.1.3",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1"
+  }
+}
